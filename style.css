@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: red;
+}
+header{
+    display:flex;
+    justify-content: space-between;
+    margin: 20px;
+    margin-top: 2px;
+    background: linear-gradient(red,orange);
+    border: 1px solid white;
+    padding: 10px;
+}
+#best{
+    color: gold;
+    background-color: black;
+    padding: 6px;
+    border-radius: 10px;
+    font-weight: 100;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+#food{
+    background-color: red;
+    border: 1px solid white;
+     box-shadow: 0px 0px 9px black;
+     color:white;
+    padding: 6px;
+    font-weight: 100;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+ul{
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    gap: 9px;
+    background-color: black;
+    width: 90%;
+    margin-left: 20px;
+    color: white;
+   
+}
+li{
+  list-style-type: none ;
+  /* margin-bottom: 15px; */
+  margin-top: -10px;
+   margin-top: -10px;
+ 
+}
+a{
+    text-decoration: none;
+    border-top: none;
+    border-bottom: none;
+    margin-left: 8px;
+    color: white;
+    
+}
+ul p{
+   border:1px solid white;
+   padding-left: 6px;
+   padding-right: 6px;
+   border-top: none;
+   border-bottom: none;
+
+}
+ a:hover{
+    color: red; 
+
+}
+.hero img{
+    width: 90%;
+    margin-left: 20px;
+    margin-top: 20px;
+    height: 16em;
+}
+.hero-text{
+    text-align: center;
+    width: 90%;
+    margin: auto;
+    color: white;
+   
+}
+.hero-text h1{
+    font-size: 0.9;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-shadow: 0px 0px 9px black;
+}
+.hero-text p{
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+.hero-text button{
+    background-color: orange;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    box-shadow: 0px 0px 9px black;
+    cursor: pointer;
+}
+.list{
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+    box-shadow: 0px 0px 9px;
+    overflow-x: scroll;
+}
+.list img{
+    width: 70%;
+}
+.second-text{
+     text-align: center;
+    width: 90%;
+    margin: auto;
+    color: white;
+    font-size: 20px;
+}
+.food{
+    background: linear-gradient(red,orange);
+    color: black;
+}
+.pics img{
+    width: 70%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 55px;
+   
+}
+.aboutus img{
+    width: 80%;
+    border-radius: 50%;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.aboutus p{
+     text-align: center;
+    width: 90%;
+    margin: auto;
+    color: white;
+    font-size: 20px;
+}
+
+.aboutus h1{
+    text-align: center;
+    text-shadow: 0px 0px 9px;
+    color: white;
+}
+.about img{
+  width: 50%;
+  margin-left: 20px;
+  margin-top: 40px;
+}
+.about{
+    display: flex;
+    gap: 20px;
+}
+.about p{
+    color: white;
+    margin-top: 40px;
+    
+}
+.contact img{
+    width: 50%;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.contact h1{
+    margin-left: 10px;
+    color: white;
+}
+.contact p{
+    margin-left: 20px;
+    color: white;
+    margin-top: 10px;
+}
+form{
+   margin-left: 20px;
+}
+#name{
+    width: 90%;
+}
+#email{
+    width:90% ;
+}
+#number{
+    width: 90%;
+}
+#radio{
+    margin-left: 30px;
+    margin-top: 20px;
+}
+#girl{
+    margin-left: 6px;
+}
+form p{
+    color: white;
+   
+}
+button {background-color: black;
+ margin-top: 30px;
+}
+body{
+    font-family: monospace;
+}
